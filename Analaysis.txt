@@ -1,0 +1,31 @@
+API Security Risk Analysis
+
+API Tested:
+https://jsonplaceholder.typicode.com/users
+
+Risk 1:
+No Authentication
+
+Impact:
+Anyone can access data.
+
+Solution:
+Use API Keys or OAuth.
+
+Risk 2:
+Public Data Exposure
+
+Impact:
+Information visible publicly.
+
+Solution:
+Limit exposed data.
+
+Risk 3:
+No Rate Limiting Visible
+
+Impact:
+API abuse possible.
+
+Solution:
+Implement rate limiting.
